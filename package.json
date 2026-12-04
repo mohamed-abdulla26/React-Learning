@@ -1,0 +1,24 @@
+{
+  "name": "react_learning",
+  "version": "1.0.0",
+  "description": "learning react fundamental",
+  "keywords": [
+    "react",
+    "learning"
+  ],
+  "homepage": "https://github.com/mohamed-abdulla26/React-Learning#readme",
+  "bugs": {
+    "url": "https://github.com/mohamed-abdulla26/React-Learning/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohamed-abdulla26/React-Learning.git"
+  },
+  "license": "ISC",
+  "author": "mohamed abdulla",
+  "type": "commonjs",
+  "main": "App.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
