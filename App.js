@@ -1,3 +1,5 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
 const heading = React.createElement("h1", {}, "welcome to react");
 // console.log(heading);
 //in the end of the day React.createElement return just an object which looks like this
