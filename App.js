@@ -14,5 +14,11 @@ const HeadingComponent=()=>(
     <h1>this is heading component</h1>
   </div>
 )
+const NormalFunctionalComponent=function(){
+  <div>
+    <Title />
+    <h1>this is heading component</h1>
+  </div>
+}
 const root=ReactDOM.createRoot(document.getElementById("root"));
 root.render(<HeadingComponent />)
