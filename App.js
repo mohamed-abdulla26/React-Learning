@@ -1,24 +1,32 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-//component composition=>injecting one component into another component
-//curly braces are used beacause return keyword used in the function body
 
+const number = 1000;
 
-const Title=()=>{
-  return <h1>this is title</h1>
-}
-//curly braces are not used because return keyword is not used in the function body
-const HeadingComponent=()=>(
+const reactElement = <p>this is react element in jsx</p>;
+const Component = () => {
+  return (
+    <div>
+      <h1>this is component</h1>
+      {/* we can use java script variable inside jsx */}
+      {number}
+      {/* we can also do calculation number inside jsx */}
+      {10 + 100}
+      {/* and also log the console inside jsx */}
+      {console.log("hi")}
+      {/* we can also use react element inside the jsx */}
+      {reactElement}
+      <h2>this is component</h2>
+    </div>
+  );
+};
+// we can use the component inside the react element also
+const reactElementDiv = (
   <div>
-    <Title />
-    <h1>this is heading component</h1>
+    <h1>this is react element out of jsx</h1>
+    <Component />
   </div>
-)
-const NormalFunctionalComponent=function(){
-  <div>
-    <Title />
-    <h1>this is heading component</h1>
-  </div>
-}
-const root=ReactDOM.createRoot(document.getElementById("root"));
-root.render(<HeadingComponent />)
+);
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(<Component />);
+root.render(reactElementDiv);
