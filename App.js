@@ -54,8 +54,10 @@ const restuarant = {
   cuisine: "north indian food",
   rate: 100,
 };
-const Card = (props) => {
-  const { resData } = props;
+//de structure inside props
+// const Card = ({resData}=props) => {
+const Card = ({resData}) => {
+  
   const { resName, cuisine, rate } = resData;
   return (
     <div className="card">
