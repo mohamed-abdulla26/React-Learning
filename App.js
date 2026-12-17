@@ -56,9 +56,8 @@ const restuarant = {
 };
 //de structure inside props
 // const Card = ({resData}=props) => {
-const Card = ({resData}) => {
+const Card = ({ resName, cuisine, rate }) => {
   
-  const { resName, cuisine, rate } = resData;
   return (
     <div className="card">
       <img
@@ -73,7 +72,7 @@ const Card = ({resData}) => {
 };
 const CardContainer = () => (
   <div className="card-container">
-    <Card resData={restuarant} />
+    <Card {... restuarant} />
   </div>
 );
 const Body = () => (
