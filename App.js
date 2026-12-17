@@ -152,10 +152,9 @@ const Card = ({ resName, cuisine, rate }) => {
 const CardContainer = () => (
   <div className="card-container">
     {/* solving warning of must have unique key 
-    usig key is important ,beacause it helps React to identify which items have changed, are added, or are removed 
-    otherwise, React won't know which items have changed and will re-render the entire list */}
-    {restaurants.map((restaurant) => (
-      <Card key={restaurant.id} {...restaurant} />
+    orelse we can use index as key,but its not recommended for dynamic lists ,mostly ask for unique keys from the data source*/}
+    {restaurants.map((restaurant, index) => (
+      <Card key={index} {...restaurant} />
     ))}
   </div>
 );
