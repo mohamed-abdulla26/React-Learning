@@ -49,28 +49,22 @@ const SearchBox = () => (
     </div>
   </div>
 );
-const Card = () => (
+const Card = (props) => (
+
   <div className="card">
     <img
       src="https://img.magnific.com/premium-photo/kacchi-biryani-restaurant-table_961875-414587.jpg?semt=ais_hybrid&w=740&q=80"
       alt="food item"
     />
-    <h1>briyani</h1>
-    <h2>indian</h2>
-    <p>100</p>
+    <h1>{props.resName}</h1>
+    <h2>{props.cuisine}</h2>
+    <p>{props.rate}</p>
   </div>
 );
 const CardContainer = () => (
   <div className="card-container">
-    <Card />
-    <Card />
-    <Card />
-    <Card />
-    <Card />
-    <Card />
-    <Card />
-    <Card />
-    <Card />
+    <Card resName="bilal" cuisine="north indian food" rate="100"/>
+    <Card resName="kfc" cuisine="fast food" rate="100"/>
   </div>
 );
 const Body = () => (
