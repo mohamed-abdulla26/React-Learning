@@ -49,8 +49,7 @@ const SearchBox = () => (
     </div>
   </div>
 );
-const Card = (props) => {
-const{resName,cuisine,rate}=props;
+const Card = ({resName,cuisine,rate}) => {
 return(
   <div className="card">
     <img
