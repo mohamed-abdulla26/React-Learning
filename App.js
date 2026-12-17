@@ -49,11 +49,83 @@ const SearchBox = () => (
     </div>
   </div>
 );
-const restuarant = {
-  resName: "bilal",
-  cuisine: "north indian food",
-  rate: 100,
-};
+const restaurants = [
+  {
+    resName: "Bilal",
+    cuisine: "North Indian",
+    rate: 100,
+  },
+  {
+    resName: "A2B",
+    cuisine: "South Indian",
+    rate: 150,
+  },
+  {
+    resName: "SS Hyderabad",
+    cuisine: "Hyderabadi Biryani",
+    rate: 200,
+  },
+  {
+    resName: "Domino's",
+    cuisine: "Pizza",
+    rate: 250,
+  },
+  {
+    resName: "KFC",
+    cuisine: "Fried Chicken",
+    rate: 180,
+  },
+  {
+    resName: "McDonald's",
+    cuisine: "Burgers and Fast Food",
+    rate: 220,
+  },
+  {
+    resName: "Subway",
+    cuisine: "Sandwiches",
+    rate: 170,
+  },
+  {
+    resName: "Saravana Bhavan",
+    cuisine: "South Indian Vegetarian",
+    rate: 120,
+  },
+  {
+    resName: "Sangeetha",
+    cuisine: "South Indian",
+    rate: 130,
+  },
+  {
+    resName: "Anjappar",
+    cuisine: "Chettinad Cuisine",
+    rate: 280,
+  },
+  {
+    resName: "Dindigul Thalappakatti",
+    cuisine: "Dindigul Biryani",
+    rate: 300,
+  },
+  {
+    resName: "Burger King",
+    cuisine: "Burgers",
+    rate: 190,
+  },
+  {
+    resName: "Pizza Hut",
+    cuisine: "Italian Pizza",
+    rate: 260,
+  },
+  {
+    resName: "Cream Stone",
+    cuisine: "Ice Cream and Desserts",
+    rate: 160,
+  },
+  {
+    resName: "Ponnusamy",
+    cuisine: "South Indian Non-Veg",
+    rate: 240,
+  },
+];
 //de structure inside props
 // const Card = ({resData}=props) => {
 const Card = ({ resName, cuisine, rate }) => {
@@ -72,7 +144,8 @@ const Card = ({ resName, cuisine, rate }) => {
 };
 const CardContainer = () => (
   <div className="card-container">
-    <Card {... restuarant} />
+    {/* this is fine but throw a warning like must need unique key */}
+    {restaurants.map((restaurant)=><Card {...restaurant}/>)}
   </div>
 );
 const Body = () => (
